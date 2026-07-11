@@ -64,7 +64,7 @@ export default function Home() {
       {/* LEFT SIDE */}
       <div className="flex w-full flex-col justify-center px-8 py-16 text-white lg:w-1/2 lg:px-16">
         <span className="mb-6 w-fit rounded-full border border-orange-500/40 bg-orange-500/10 px-4 py-2 text-sm font-medium text-orange-300">
-          🔥 Youth Program 2026
+          🔥 Teens Ablaze 2026
         </span>
 
         <h1 className="text-5xl font-black leading-tight md:text-7xl">
@@ -84,22 +84,23 @@ export default function Home() {
           <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-xl">
             <p className="text-sm text-zinc-400">📅 Date</p>
             <h3 className="mt-1 text-xl font-semibold">
-              To Be Announced
+              22,  August 2026
             </h3>
           </div>
 
           <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-xl">
             <p className="text-sm text-zinc-400">🕒 Time</p>
             <h3 className="mt-1 text-xl font-semibold">
-              To Be Announced
+              9:AM
             </h3>
           </div>
 
           <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-xl">
             <p className="text-sm text-zinc-400">📍 Venue</p>
             <h3 className="mt-1 text-xl font-semibold">
-              To Be Announced
+              RCCG The Shepherds Place 
             </h3>
+            <p className="text-sm text-zinc-400">2, Titilayo Street, off Niyi Ogunbameru Street, Balogun Lagos 100263, Lagos</p>
           </div>
         </div>
       </div>
